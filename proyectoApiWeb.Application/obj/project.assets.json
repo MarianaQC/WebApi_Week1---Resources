@@ -1,0 +1,89 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "proyectoApiWeb.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/proyectoApiWeb.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/proyectoApiWeb.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "proyectoApiWeb.Domain/1.0.0": {
+      "type": "project",
+      "path": "../proyectoApiWeb.Domain/proyectoApiWeb.Domain.csproj",
+      "msbuildProject": "../proyectoApiWeb.Domain/proyectoApiWeb.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "proyectoApiWeb.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/mary/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/mary/Escritorio/APUNTES/WEB.API_S1/proyectoApiWeb.Application/proyectoApiWeb.Application.csproj",
+      "projectName": "proyectoApiWeb.Application",
+      "projectPath": "/home/mary/Escritorio/APUNTES/WEB.API_S1/proyectoApiWeb.Application/proyectoApiWeb.Application.csproj",
+      "packagesPath": "/home/mary/.nuget/packages/",
+      "outputPath": "/home/mary/Escritorio/APUNTES/WEB.API_S1/proyectoApiWeb.Application/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/mary/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/mary/Escritorio/APUNTES/WEB.API_S1/proyectoApiWeb.Domain/proyectoApiWeb.Domain.csproj": {
+              "projectPath": "/home/mary/Escritorio/APUNTES/WEB.API_S1/proyectoApiWeb.Domain/proyectoApiWeb.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.120/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+@proyectoApiWeb.Api_HostAddress = http://localhost:5156
+
+GET {{proyectoApiWeb.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

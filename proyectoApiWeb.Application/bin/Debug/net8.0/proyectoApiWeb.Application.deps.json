@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "proyectoApiWeb.Application/1.0.0": {
+        "dependencies": {
+          "proyectoApiWeb.Domain": "1.0.0"
+        },
+        "runtime": {
+          "proyectoApiWeb.Application.dll": {}
+        }
+      },
+      "proyectoApiWeb.Domain/1.0.0": {
+        "runtime": {
+          "proyectoApiWeb.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "proyectoApiWeb.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "proyectoApiWeb.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
